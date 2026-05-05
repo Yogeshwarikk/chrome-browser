@@ -1,0 +1,55 @@
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+:root {
+  --c-chrome-bg:     #dee1e6;
+  --c-toolbar-bg:    #f1f3f4;
+  --c-tab-active:    #ffffff;
+  --c-tab-hover:     #e2e5e9;
+  --c-accent:        #1a73e8;
+  --c-accent-dark:   #1557b0;
+  --c-text-primary:  #202124;
+  --c-text-muted:    #5f6368;
+  --c-border:        #c4c7c5;
+  --c-shadow:        rgba(0, 0, 0, 0.14);
+  --c-danger:        #d93025;
+}
+
+html, body, #root {
+  height: 100%;
+  overflow: hidden;
+  font-family: 'Roboto', -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+.browser-shell {
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+  width: 100vw;
+  background: var(--c-chrome-bg);
+}
+
+.browser-chrome {
+  flex-shrink: 0;
+  background: var(--c-chrome-bg);
+}
+
+.browser-viewport {
+  flex: 1;
+  overflow: hidden;
+  position: relative;
+  background: #fff;
+}
+
+.tab-panel {
+  display: none;
+  width: 100%;
+  height: 100%;
+}
+
+.tab-panel--active {
+  display: block;
+}

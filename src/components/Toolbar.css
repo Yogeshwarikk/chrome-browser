@@ -1,0 +1,134 @@
+.toolbar {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  padding: 5px 8px 7px;
+  background: var(--c-toolbar-bg);
+  border-top: 1px solid var(--c-border);
+}
+
+/* Nav buttons */
+.toolbar__nav {
+  display: flex;
+  align-items: center;
+  gap: 1px;
+}
+
+.nav-btn {
+  width: 32px;
+  height: 32px;
+  border: none;
+  background: transparent;
+  color: var(--c-text-primary);
+  cursor: pointer;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: background 0.12s;
+  outline: none;
+}
+
+.nav-btn:hover:not(.nav-btn--disabled) {
+  background: rgba(0, 0, 0, 0.08);
+}
+
+.nav-btn--disabled {
+  color: #bdc1c6;
+  cursor: default;
+}
+
+/* Address bar */
+.toolbar__address {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  height: 34px;
+  padding: 0 12px;
+  background: #fff;
+  border: 1.5px solid var(--c-border);
+  border-radius: 18px;
+  transition: border-color 0.15s, box-shadow 0.15s;
+}
+
+.toolbar__address:hover {
+  border-color: #9aa0a6;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.1);
+}
+
+.toolbar__address--focused {
+  border-color: var(--c-accent);
+  box-shadow: 0 0 0 3px rgba(26, 115, 232, 0.18);
+}
+
+.toolbar__address-icon {
+  display: flex;
+  align-items: center;
+  flex-shrink: 0;
+}
+
+.toolbar__input {
+  flex: 1;
+  border: none;
+  outline: none;
+  font-size: 14px;
+  font-family: 'Roboto', sans-serif;
+  color: var(--c-text-primary);
+  background: transparent;
+  min-width: 0;
+  letter-spacing: 0.01em;
+}
+
+.toolbar__input::placeholder {
+  color: var(--c-text-muted);
+}
+
+.toolbar__clear,
+.toolbar__bookmark {
+  width: 22px;
+  height: 22px;
+  border: none;
+  background: transparent;
+  cursor: pointer;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  transition: background 0.12s;
+  padding: 0;
+  outline: none;
+}
+
+.toolbar__clear:hover,
+.toolbar__bookmark:hover {
+  background: rgba(0, 0, 0, 0.07);
+}
+
+/* Right actions */
+.toolbar__actions {
+  display: flex;
+  align-items: center;
+  gap: 1px;
+}
+
+.toolbar-btn {
+  width: 32px;
+  height: 32px;
+  border: none;
+  background: transparent;
+  color: var(--c-text-muted);
+  cursor: pointer;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: background 0.12s;
+  outline: none;
+}
+
+.toolbar-btn:hover {
+  background: rgba(0, 0, 0, 0.08);
+  color: var(--c-text-primary);
+}
